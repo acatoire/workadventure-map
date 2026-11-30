@@ -561,7 +561,7 @@
                         {
                          "name":"openTab",
                          "type":"string",
-                         "value":"https:\/\/claude.ai\/artifact\/VaZfUZh8pSkyycymdA7VHj?sk=lVwddzgfFQr94n5BHj7-pQ"
+                         "value":"https:\/\/claude.ai\/artifact\/VaZfUZh8pSkyycymdA7VHj"
                         }, 
                         {
                          "name":"openWebsiteTrigger",
