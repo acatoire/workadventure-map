@@ -66,12 +66,14 @@ There is no separate staging, so a push to `main` is live.
 
 Our own objects live in one image, `mythic_tiles`, which is embedded in **both** maps at the same `firstgid`: 2956, the last tileset in each.
 WorkAdventure needs tilesets embedded in the map, not external `.tsx` files.
-It holds the team logo and the Magic paintings, each with half-tile-offset versions for centring on walls, our arcade cabinets, and LPC Revised office furniture.
+It holds the team logo and the Magic paintings, each with half-tile-offset versions for centring on walls, the whiteboard words, our two arcade cabinets, one LPC Revised planter and a wall calendar (11 rows).
+Unused LPC furniture was removed in 2026 to keep the image small: add back only what a map uses.
 `LICENSE.assets` lists what is where and who to credit.
 
 Rules, because placed tiles are stored as `firstgid + row * 8 + column`:
 - **Keep it 8 tiles (256 px) wide.** Changing the width renumbers every tile already placed in the maps.
-- **Add new objects only in empty cells or in new rows at the bottom.** Never move or overwrite existing pixels.
+- **Add new objects only in empty cells or in new rows at the bottom.** Never move or overwrite existing pixels,
+  unless you also remap every placed GID in every `.tmj` (and check the maps render the same).
   An empty cell can still be placed in a map (an invisible tile), so before drawing in one, check that no `.tmj` uses its GID; prefer new rows.
 - After resizing the image, update `imageheight` and `tilecount` (columns × rows) of the `mythic_tiles` entry in **every** `.tmj`, then run `npm run buildmap`.
 - Keep any new tileset after `mythic_tiles`, or give `mythic_tiles` room, so that `firstgid` does not change.
