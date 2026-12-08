@@ -17,7 +17,7 @@ WA.onInit().then(() => {
             // The build copies public/ to the root of dist/. The dev server serves it under /public
             // and bundles this script without Vite, so import.meta.env is undefined there.
             url: new URL(import.meta.env?.PROD ? 'clocks.html' : 'public/clocks.html', WA.room.mapURL).toString(),
-            position: { x: 406, y: 36, width: 144, height: 48 },
+            position: { x: 566, y: 356, width: 144, height: 48 },
             origin: 'map',
             scale: 0.5,
             visible: true,
