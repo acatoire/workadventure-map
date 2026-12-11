@@ -66,7 +66,7 @@ There is no separate staging, so a push to `main` is live.
 
 Our own objects live in one image, `mythic_tiles`, which is embedded in **both** maps at the same `firstgid`: 2956, the last tileset in each.
 WorkAdventure needs tilesets embedded in the map, not external `.tsx` files.
-It holds the team logo and the Magic paintings, each with half-tile-offset versions for centring on walls, the whiteboard words, our two arcade cabinets, one LPC Revised planter and a wall calendar (11 rows).
+It holds the team logo and the Magic paintings, each with half-tile-offset versions for centring on walls, the whiteboard words, our two arcade cabinets, one LPC Revised planter, a wall calendar and an "At Home" sign (13 rows).
 Unused LPC furniture was removed in 2026 to keep the image small: add back only what a map uses.
 `LICENSE.assets` lists what is where and who to credit.
 
