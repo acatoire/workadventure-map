@@ -625,7 +625,7 @@
          "columns":8,
          "firstgid":2956,
          "image":"tilesets\/mythic_tiles.png",
-         "imageheight":352,
+         "imageheight":416,
          "imagewidth":256,
          "margin":0,
          "name":"mythic_tiles",
@@ -633,10 +633,10 @@
                 {
                  "name":"tilesetCopyright",
                  "type":"string",
-                 "value":"mythic_tiles: team logo (property of its owner); arcade cabinets and wall calendar drawn for this map. Magic: The Gathering logos are trademarks of Wizards of the Coast. Planter from LPC Revised (https:\/\/github.com\/ElizaWy\/LPC) by Lanea Zimmerman (Sharm), recolored by Eliza Wyatt (DeathsDarling), OGA-BY 3.0."
+                 "value":"mythic_tiles: team logo (property of its owner); arcade cabinets, wall calendar and \"At Home\" sign drawn for this map. Magic: The Gathering logos are trademarks of Wizards of the Coast. Planter from LPC Revised (https:\/\/github.com\/ElizaWy\/LPC) by Lanea Zimmerman (Sharm), recolored by Eliza Wyatt (DeathsDarling), OGA-BY 3.0."
                 }],
          "spacing":0,
-         "tilecount":88,
+         "tilecount":104,
          "tileheight":32,
          "tilewidth":32
         }],
