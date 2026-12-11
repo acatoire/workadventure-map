@@ -64,7 +64,7 @@ There is no separate staging, so a push to `main` is live.
 
 ### Shared custom tileset: `tilesets/mythic_tiles.png`
 
-Our own objects live in one image, `mythic_tiles`, which is embedded in **both** maps at the same `firstgid`: 2956, the last tileset in each.
+Our own objects live in one image, `mythic_tiles`, which is embedded in **both** maps as the last tileset: `firstgid` 2950 in `office.tmj` (its unused `WA_Logo_Long` tileset was removed) and 2956 in `conference.tmj`.
 WorkAdventure needs tilesets embedded in the map, not external `.tsx` files.
 It holds the team logo and the Magic paintings, each with half-tile-offset versions for centring on walls, the whiteboard words, our two arcade cabinets, one LPC Revised planter, a wall calendar and an "At Home" sign (13 rows).
 Unused LPC furniture was removed in 2026 to keep the image small: add back only what a map uses.
