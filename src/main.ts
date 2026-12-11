@@ -2,6 +2,7 @@
 /// <reference types="vite/client" />
 
 import { bootstrapExtra } from "@workadventure/scripting-api-extra";
+import { goHome, scheduleNightlyRefresh } from "./nightlyRefresh";
 
 console.log('Script started successfully');
 
@@ -23,6 +24,13 @@ WA.onInit().then(() => {
             visible: true,
             allowApi: false,
         });
+    }
+
+    // Nightly reload to the "home" entry, at 04:00 local time.
+    scheduleNightlyRefresh();
+    // On the local dev server only, a menu entry runs it right away, to test it.
+    if (!import.meta.env?.PROD) {
+        WA.ui.registerMenuCommand('Test nightly refresh', { callback: goHome });
     }
 
     // The line below bootstraps the Scripting API Extra library that adds a number of advanced properties/features to WorkAdventure
