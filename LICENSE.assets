@@ -35,6 +35,10 @@ Custom tileset shared by all maps of this repository. It contains:
 - "At Home" wooden sign (rows 12-13, columns 1-2): drawn for this map, same license as the map (LICENSE.map).
 - Angled monitors (row 14, columns 1 and 3) and keyboard with mouse (row 14, column 2): adapted for this map from the
   WorkAdventure "Miscellaneous" tileset (keyboard and PC tower removed, mirrored), under the WorkAdventure specific resources license above.
+- Christmas tree (rows 15-17, columns 1-2): adapted for this map from a pine of the WorkAdventure "Exterior" tileset
+  (star, garlands and baubles added), under the WorkAdventure specific resources license above.
+- Christmas gifts, wreath, stocking and candy cane (row 15, columns 3-8), string lights (row 16, columns 3-4) and snowman
+  (rows 16-17, column 5): drawn for this map, same license as the map (LICENSE.map).
 
 ## sounds/
 
