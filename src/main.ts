@@ -11,14 +11,14 @@ WA.onInit().then(() => {
     console.log('Scripting API ready');
     console.log('Player tags: ',WA.player.tags)
 
-    // Team clocks (Manila, New York, Paris) on the office wall, always visible.
+    // Team clocks (Manila, New York, Paris) on the wall above the couch, always visible.
     if (WA.room.mapURL.includes('office.tmj')) {
         WA.room.website.create({
             name: 'teamClocks',
             // The build copies public/ to the root of dist/. The dev server serves it under /public
             // and bundles this script without Vite, so import.meta.env is undefined there.
             url: new URL(import.meta.env?.PROD ? 'clocks.html' : 'public/clocks.html', WA.room.mapURL).toString(),
-            position: { x: 566, y: 356, width: 144, height: 48 },
+            position: { x: 220, y: 355, width: 144, height: 48 },
             origin: 'map',
             scale: 0.5,
             visible: true,
